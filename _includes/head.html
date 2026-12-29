@@ -46,7 +46,7 @@
     <meta property="og:url" content="{{ site.url }}{{ page.url }}">
     <meta property="og:site_name" content="{{ site.title | xml_escape }}">
     {% if site.post_preview_image %}
-    <meta property="og:image" content="{{ site.url }}/img/og/OG-generic.png">
+    <meta property="og:image" content="{{ site.url }}{{ page.og_image | default: '/img/og/preseq-OG.png' }}">
     {% endif %}
 
     <!-- Twitter Card -->
