@@ -74,6 +74,6 @@ My best advice is as follows:
 [^1]:  i.e. If you used random data instead of your chosen dataset, would the resulting art be different? Does your data prove a point better than random data would? 
 And yes, I am aware that data _are_ plural… to academics (and other worshippers of pedantry). It’ll be okay.
 
-[^2]:  Brief description of jamuary needs to go here.
+[^2]:  Jamuary (or JAMuary) is an annual worldwide event where musicians challenge themselves to record and share a piece of their music every day for the month of January. The progenitor of Jamuary is [https://www.youtube.com/@truecuckoo](True Cuckoo){:target="_blank"} (aka Andreas Paleologos), the brilliant and quirky Norwegian musician and sound designer who came up with the idea in 2016. Searching on YouTube or Instagram for the `#jamuary` hashtag (or with the year - `#jamuary2026`) will likely return an overwhelming number of results, as well as a wide range of interpretations of the challenge.
 
 [^3]:  The Shooting Incident Data dataset that I used has been archived as of February, 2026. Shooting incidents are now broken out into three related datasets.
