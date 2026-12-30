@@ -70,9 +70,9 @@ My best advice is as follows:
 - Work intentionally and don’t default to arbitrary
 
 
+---
 
-[^1]:  i.e. If you used random data instead of your chosen dataset, would the resulting art be different? Does your data prove a point better than random data would? 
-And yes, I am aware that data _are_ plural… to academics (and other worshippers of pedantry). It’ll be okay.
+[^1]:  i.e. If you used random data instead of your chosen dataset, would the resulting art be different? Does your data prove a point better than random data would? And yes, I am aware that data _are_ plural… to academics (and other worshippers of pedantry). It’ll be okay.
 
 [^2]:  Jamuary (or JAMuary) is an annual worldwide event where musicians challenge themselves to record and share a piece of their music every day for the month of January. The progenitor of Jamuary is [True Cuckoo](https://www.youtube.com/@truecuckoo){:target="_blank"} (aka Andreas Paleologos), the brilliant and quirky Norwegian musician and sound designer who came up with the idea in 2016. Searching on YouTube or Instagram for the `#jamuary` hashtag (or with the year - `#jamuary2026`) will likely return an overwhelming number of results, as well as a wide range of interpretations of the challenge.
 
